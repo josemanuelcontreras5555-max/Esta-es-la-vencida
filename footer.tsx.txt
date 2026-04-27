@@ -1,0 +1,88 @@
+import { MapPin, Phone, Mail, Facebook, MessageCircle } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import logoImage from "@assets/IMG-20260413-WA0021_1776103937752.jpg";
+
+export function Footer() {
+  return (
+    <footer id="contacto" className="bg-foreground text-white pt-20 pb-10 border-t border-primary/20">
+      <div className="container px-4 md:px-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+          <div className="space-y-4">
+            <img
+              src={logoImage}
+              alt="Decoraciones ALEX"
+              className="h-20 w-20 rounded-full bg-white object-cover p-1 shadow-lg"
+            />
+            <h3 className="font-serif text-2xl font-bold tracking-wider text-primary">Decoraciones ALEX</h3>
+            <p className="text-gray-400 text-sm leading-relaxed">
+              Transformando tus sueños en escenarios reales. 18 años de experiencia creando celebraciones elegantes y memorables.
+            </p>
+          </div>
+
+          <div>
+            <h4 className="font-serif text-lg font-bold mb-6 border-b border-primary/30 pb-2 inline-block">Contacto</h4>
+            <ul className="space-y-4 text-gray-300">
+              <li className="flex items-start gap-3 group">
+                <Phone className="w-5 h-5 text-primary shrink-0 group-hover:scale-110 transition-transform" />
+                <a href="tel:+524871020615" className="hover:text-primary transition-colors">487 102 0615</a>
+              </li>
+              <li className="flex items-start gap-3 group">
+                <Mail className="w-5 h-5 text-primary shrink-0 group-hover:scale-110 transition-transform" />
+                <a href="mailto:alejandroricorojas@gmail.com" className="hover:text-primary transition-colors text-sm">alejandroricorojas@gmail.com</a>
+              </li>
+              <li className="flex items-start gap-3 group">
+                <MapPin className="w-5 h-5 text-primary shrink-0 group-hover:scale-110 transition-transform" />
+                <span className="text-sm">Ciudad Fernández, S.L.P.<br/>CP 79660</span>
+              </li>
+            </ul>
+            <div className="mt-6 grid gap-3">
+              <Button size="sm" className="rounded-full justify-start" asChild>
+                <a href="tel:+524871020615">
+                  <Phone className="mr-2 h-4 w-4" />
+                  Llamar
+                </a>
+              </Button>
+              <Button size="sm" className="rounded-full justify-start bg-[#25D366] text-white hover:bg-[#20ba56]" asChild>
+                <a href="https://wa.me/524871020615?text=Hola,%20quiero%20información%20sobre%20decoración%20para%20mi%20evento" target="_blank" rel="noopener noreferrer">
+                  <MessageCircle className="mr-2 h-4 w-4" />
+                  WhatsApp
+                </a>
+              </Button>
+              <Button size="sm" variant="outline" className="rounded-full justify-start border-white/20 bg-transparent text-white hover:bg-white hover:text-black" asChild>
+                <a href="mailto:alejandroricorojas@gmail.com">
+                  <Mail className="mr-2 h-4 w-4" />
+                  Enviar correo
+                </a>
+              </Button>
+            </div>
+          </div>
+
+          <div>
+            <h4 className="font-serif text-lg font-bold mb-6 border-b border-primary/30 pb-2 inline-block">Enlaces</h4>
+            <ul className="space-y-3 text-gray-300">
+              <li><a href="#home" className="hover:text-primary transition-colors">Inicio</a></li>
+              <li><a href="#servicios" className="hover:text-primary transition-colors">Servicios</a></li>
+              <li><a href="#paquetes" className="hover:text-primary transition-colors">Paquetes</a></li>
+              <li><a href="#galeria" className="hover:text-primary transition-colors">Galería</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-serif text-lg font-bold mb-6 border-b border-primary/30 pb-2 inline-block">Síguenos</h4>
+            <p className="text-gray-400 text-sm mb-4">Descubre más de nuestro trabajo en redes sociales.</p>
+            <div className="flex gap-4">
+              <a href="https://www.facebook.com/share/1AhUav9wKr/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Decoraciones ALEX" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-primary hover:border-primary transition-all">
+                <Facebook className="w-5 h-5" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+          <p>© {new Date().getFullYear()} Decoraciones ALEX. Todos los derechos reservados.</p>
+          <p>Ciudad Fernández, San Luis Potosí</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

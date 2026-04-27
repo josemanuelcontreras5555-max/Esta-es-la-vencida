@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeLé Cafetería - El mejor café de la ciudad</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-coffee"></i> MeLé</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#sobre-nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>El arte del <span class="highlight">café perfecto</span></h1>
+            <p>Descubre sabores únicos en cada taza. Experiencia cafetera auténtica.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Ver Menú</a>
+                <a href="#contacto" class="btn btn-secondary">Reservar Mesa</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="coffee-steam"></div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Nuestro Menú</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="cafes">Cafés</button>
+                <button class="tab-btn" data-tab="bebidas">Bebidas</button>
+                <button class="tab-btn" data-tab="postres">Postres</button>
+            </div>
+            
+            <div class="menu-content">
+                <!-- Cafés -->
+                <div class="tab-content active" id="cafes">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop" alt="Espresso">
+                            <h3>Espresso Clásico</h3>
+                            <p>Intenso y aromático</p>
+                            <span class="price">$2.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1512568400610-42b9a7c418bc?w=400&h=300&fit=crop" alt="Latte">
+                            <h3>Latte Cremoso</h3>
+                            <p>Leche vaporizada y espresso</p>
+                            <span class="price">$3.80</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1577968897966-f97b7099b2cd?w=400&h=300&fit=crop" alt="Cold Brew">
+                            <h3>Cold Brew</h3>
+                            <p>Frío, suave y refrescante</p>
+                            <span class="price">$4.20</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bebidas -->
+                <div class="tab-content" id="bebidas">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1511671782779-cb56e135bd67?w=400&h=300&fit=crop" alt="Jugo">
+                            <h3>Jugo Natural</h3>
+                            <p>Frescos del día</p>
+                            <span class="price">$3.00</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1542994983-9f59d76e0d19?w=400&h=300&fit=crop" alt="Té">
+                            <h3>Té Artesanal</h3>
+                            <p>Selección premium</p>
+                            <span class="price">$2.80</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postres -->
+                <div class="tab-content" id="postres">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop" alt="Cheesecake">
+                            <h3>Cheesecake</h3>
+                            <p>Clásico NY style</p>
+                            <span class="price">$4.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://images.unsplash.com/photo-1562440499-64e1046e2cf8?w=400&h=300&fit=crop" alt="Brownie">
+                            <h3>Brownie Casero</h3>
+                            <p>Con nueces y chocolate</p>
+                            <span class="price">$3.90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="sobre-nosotros" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Sobre MeLé</h2>
+                    <p>En MeLé Cafetería creamos experiencias únicas con cada taza. Usamos los mejores granos de café seleccionados a mano y técnicas artesanales para ofrecerte el sabor perfecto.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Tazas diarias</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15</h3>
+                            <p>Años experiencia</p>
+                        </div>
+                        <div class="stat">
+                            <h3>98%</h3>
+                            <p>Satisfacción</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&h=400&fit=crop" alt="Interior MeLé">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>Av. Principal 123, Centro</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horario</h3>
+                            <p>Lun-Dom: 7am - 10pm</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Tu nombre" required>
+                    <input type="email" placeholder="Tu email" required>
+                    <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3><i class="fas fa-coffee"></i> MeLé</h3>
+                    <p>El sabor que enamora.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MeLé Cafetería. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

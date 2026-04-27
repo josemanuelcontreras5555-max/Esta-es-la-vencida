@@ -1,0 +1,12 @@
+﻿Aspecto,Antes,Ahora
+**Diseño**,"Básico, oscuro simple","Premium con paleta café/dorado, tipografía Playfair Display + Inter"
+**Navegación**,Ninguna,"Navbar fija con blur, smooth scroll, mobile responsive"
+**Hero**,Texto plano,"Foto de fachada como fondo con overlay, badge animado, rating destacado"
+**Fotos**,Ninguna,"5 fotos integradas en hero, galería, sobre nosotros, menú y CTA"
+**Animaciones**,Ninguna,"Fade-in al scroll, hover effects, floating elements"
+**Menú**,Lista simple,"Cards premium con descripciones, precios destacados, badges de leche"
+**Galería**,No existía,Grid masonry con overlay hover y captions
+**Ubicación**,Texto simple,Layout dual con info estructurada + mapa placeholder
+**Footer**,Simple,"3-columnas con navegación, contacto y redes sociales"
+**SEO**,Básico,"Meta tags completos, Open Graph, keywords"
+**Responsive**,Limitado,Mobile-first con menú hamburguesa
